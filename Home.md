@@ -78,7 +78,7 @@ Comercialização do sistema nesta fase inicial
 
 | VERSÃO | DATA       | AUTORES                                                                 | NOTA DA REVISÃO |
 |--------|------------|------------------------------------------------------------------------|-----------------|
-| 1,0    | 17/03/2026 | Breno Oliveira, Guilherme Moreira, Gustavo Mathias, Marcelo Vieira, Nikolas Fernandes | Criação da TAP |
+| 1,0    | 17/03/2026 | Breno Oliveira, Guilherme Moreira, Gustavo Mathias, Nikolas Fernandes | Criação da TAP |
 
 ---
 
@@ -136,7 +136,6 @@ O sistema deverá atender aos seguintes requisitos técnicos:
 | Breno Oliveira     | Project Owner e Desenvolvedor BackEnd         | Responsável pela gestão do projeto, definição de requisitos e desenvolvimento da lógica e APIs do back-end. |
 | Guilherme Moreira  | Desenvolvedor Full-Stack                      | Responsável pelo desenvolvimento full-stack, integrando front-end e back-end e auxiliando na implementação das funcionalidades. |
 | Gustavo Mathias    | Desenolvedor Mobile                           | Responsável pelo desenvolvimento da versão mobile, garantindo usabilidade, responsividade e integração com o sistema. |
-| Marcelo Vieira     | Desenvolvedor Front-End                       | Responsável pela criação da interface web, focando na experiência do usuário e integração com o back-end. |
 | Nikolas Fernandes  | Projetos e Administrador de Banco de Dados    | Responsável pelo apoio na gestão do projeto e pela modelagem e administração do banco de dados. |
 
 ---
