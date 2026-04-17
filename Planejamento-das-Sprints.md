@@ -160,9 +160,9 @@ Dar continuidade ao desenvolvimento do sistema, implementando as principais func
 - Conforme o desenvolvimento do Back-End e estimado que procedures e triggers serão feitas;
 
 - **Data de entrega:** A definir
-- **Responsável:** A definir
+- **Responsável:** Nikolas 
 
-### 2. Back-end
+### 2. Finalização do Back-end
 
 - Desenvolvimento dos endpoints principais;
 - CRUD das entidades do sistema;
@@ -172,30 +172,33 @@ Dar continuidade ao desenvolvimento do sistema, implementando as principais func
 - **Data de entrega:**
 - **Responsável:** Breno 
 
-### 3. Finalização das telas e inicio da integração
+### 3. Finalização das telas e inicio da integração do Front-End
 
 - Consumo da API maps;
 - Implementação das telas;
 - Validações de formulários;
 - Navegação entre módulos.
 
-- **Data de entrega:**
+- **Data de entrega:** 15/0
 - **Responsável:** 
 
-### 4. Mobile
+### 4. Finalização das telas e inicio da integração  Mobile
 
 - Implementação das funcionalidades principais;
 - Integração com API;
-- Persistência local, se necessário.
 
 - **Data de entrega:**
 - **Responsável:** 
 
 ### 5. Teste de Software
+Construção dos documentos de testes da aplicação, visando garantir a qualidade do SoftWare.
 
 - Roteiro de teste funcional;
 - Roteiro de teste usabilidade;
 - Roteiro de teste desempenho;
+
+- **Data de entrega:** 15/05/2026
+- **Responsável:** A definir
 
 ---
 
@@ -275,7 +278,12 @@ Preparar a versão final do projeto, organizar a apresentação e alinhar a part
 - **Responsável:** Breno, Guilherme, Nikolas e Gustavo Mathias 
 
 ### 3. Apresentação
-- sistema em funcionamento;
+- Apresentar o problema que motivou a solução;
+- Apresentação das principais funcionalidades;
+- Simulação de uso.
+
+- **Data de entrega:** 10/06/2026
+- **Responsável:** Breno, Guilherme, Nikolas e Gustavo Mathias 
 ---
 
 # Resumo
