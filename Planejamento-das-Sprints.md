@@ -91,9 +91,9 @@ Conversão do modelo conceitual para estrutura lógica contendo:
 
 ### 2. Script do Banco de Dados
 
-Desenvolvimento do script SQL inicial com criação de todas as tabelas e constraints.
+Desenvolvimento do script SQL inicial com criação de todas as tabelas.
 
-- **Data de entrega:**
+- **Data de entrega:** 22/04/2026 
 - **Responsável:** Nikolas
 
 ### 3. Swagger do Back-end
@@ -105,32 +105,25 @@ Documentação inicial dos endpoints da API contendo:
 - Estrutura de requisição;
 - Estrutura de resposta.
 
-- **Data de entrega:**
+- **Data de entrega:** 25/04/2026 
 - **Responsável:** Breno
 
-### 4. Telas Iniciais Mobile
-
-Construção das telas mobile de:
-
-- Login;
-- Cadastro;
-- Home;
-- Navegação inicial.
-
-- **Data de entrega:** 22/04/2026
-- **Responsável:** Gustavo
+### 4. Endpoints iniciais 
+- Métodos HTTP; 
+- Teste unitário;
 
 ### 5. Telas Principais do Sistema
 
-Desenvolvimento das principais interfaces da aplicação:
+Desenvolvimento das principais interfaces do Front-End:
 
 - Home;
 - Veículos;
 - Manutenção;
-- Gastos.
+- Gastos;
+- Serviço.
 
-- **Data de entrega:**
-- **Responsável:** 
+- **Data de entrega:** 30/04/2025
+- **Responsável:** Guilherme.
 
 ---
 
@@ -174,10 +167,11 @@ Dar continuidade ao desenvolvimento do sistema, implementando as principais func
 - **Data de entrega:**
 - **Responsável:** 
 
-### Qualidade
+### Teste de Software
 
-- Testes unitários iniciais;
-- Testes funcionais parciais.
+- Roteiro de teste funcional;
+- Roteiro de teste usabilidade;
+- Roteiro de teste desempenho;
 
 ---
 
