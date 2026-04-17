@@ -109,6 +109,7 @@ Documentação inicial dos endpoints da API contendo:
 - **Responsável:** Breno
 
 ### 4. Endpoints iniciais 
+Iniciar a o desenvolvimento da API da aplicação 
 - Métodos HTTP; 
 - Teste unitário;
 
@@ -154,7 +155,14 @@ Dar continuidade ao desenvolvimento do sistema, implementando as principais func
 
 ## Entregas
 
-### Back-end
+### 1. Criação de triggers e procedures
+
+- Conforme o desenvolvimento do Back-End e estimado que procedures e triggers serão feitas;
+
+- **Data de entrega:** A definir
+- **Responsável:** A definir
+
+### 2. Back-end
 
 - Desenvolvimento dos endpoints principais;
 - CRUD das entidades do sistema;
@@ -164,7 +172,7 @@ Dar continuidade ao desenvolvimento do sistema, implementando as principais func
 - **Data de entrega:**
 - **Responsável:** Breno 
 
-### Front-end Web
+### 3. Finalização das telas e inicio da integração
 
 - Consumo da API maps;
 - Implementação das telas;
@@ -174,7 +182,7 @@ Dar continuidade ao desenvolvimento do sistema, implementando as principais func
 - **Data de entrega:**
 - **Responsável:** 
 
-### Mobile
+### 4. Mobile
 
 - Implementação das funcionalidades principais;
 - Integração com API;
@@ -183,7 +191,7 @@ Dar continuidade ao desenvolvimento do sistema, implementando as principais func
 - **Data de entrega:**
 - **Responsável:** 
 
-### Teste de Software
+### 5. Teste de Software
 
 - Roteiro de teste funcional;
 - Roteiro de teste usabilidade;
@@ -204,16 +212,7 @@ Concluir as funcionalidades pendentes, integrar todas as partes do sistema e rea
 
 ## Entregas
 
-### Back-end
-
-- Finalização dos últimos endpoints;
-- Correções de bugs;
-- Melhorias de performance;
-- Revisão de segurança básica.
-
-### Front-end Web
-
-- Responsividade;
+### 1. Finalização Front-end
 - Ajustes visuais;
 - Correções de usabilidade;
 - Integração total com API.
@@ -221,20 +220,19 @@ Concluir as funcionalidades pendentes, integrar todas as partes do sistema e rea
 - **Data de entrega:** A definir
 - **Responsável:** A definir
 
-### Mobile
-
+### 2. Finalização Mobile
 - Ajustes finais;
-- Correções de interface;
-- Integração definitiva com back-end.
+- Correções de usabilidade;
+- Integração total com a API.
 
 - **Data de entrega:** A definir
 - **Responsável:** A definir
 
-### Banco de Dados
+### 3. Teste da aplicação:
 
-- Validação de estrutura;
-- Testes de integridade;
-- Revisão de consultas.
+- Correções de bugs;
+- Melhorias de performance;
+- Revisão de segurança básica.
 
 - **Data de entrega:** A definir
 - **Responsável:** A definir
@@ -249,7 +247,7 @@ Concluir as funcionalidades pendentes, integrar todas as partes do sistema e rea
 # Sprint 05 — Apresentação Final
 ## Período
 
-### **29/05/2026 a 09/06/2026**
+### **29/05/2026 a 10/06/2026**
 
 ## Objetivo
 
@@ -257,7 +255,7 @@ Preparar a versão final do projeto, organizar a apresentação e alinhar a part
 
 ## Entregas
 
-### Sistema
+### 1. Sistema
 
 - Deploy da versão final;
 - Validação final de funcionamento;
@@ -266,16 +264,18 @@ Preparar a versão final do projeto, organizar a apresentação e alinhar a part
 - **Data de entrega:** A definir
 - **Responsável:** A definir
 
-### Apresentação
+### 2. Preparação da Apresentação
 
 - Roteiro de falas por integrante;
 - Ajustes finais dos slides;
 - Ensaios de apresentação;
 - Revisão técnica do conteúdo.
 
-- **Data de entrega:**
+- **Data de entrega:** A definir
 - **Responsável:** Breno, Guilherme, Nikolas e Gustavo Mathias 
 
+### 3. Apresentação
+- sistema em funcionamento;
 ---
 
 # Resumo
