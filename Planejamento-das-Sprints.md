@@ -112,9 +112,12 @@ Documentação inicial dos endpoints da API contendo:
 - Métodos HTTP; 
 - Teste unitário;
 
-### 5. Telas Principais do Sistema
+- **Data de entrega:** 30/04/2026  
+- **Responsáveis:** Breno
 
-Desenvolvimento das principais interfaces do Front-End:
+### 5. Telas Principais Front-End
+
+Desenvolvimento das principais interfaces:
 
 - Home;
 - Veículos;
@@ -125,6 +128,19 @@ Desenvolvimento das principais interfaces do Front-End:
 - **Data de entrega:** 30/04/2025
 - **Responsável:** Guilherme.
 
+
+Desenvolvimento das principais interfaces:
+
+- Home;
+- Veículos;
+- Manutenção;
+- Gastos;
+- Serviço.
+
+- **Data de entrega:** 30/04/2025
+- **Responsável:** Gustavo Mathias.
+
+### 7. Telas Principais Mobile
 ---
 
 # Sprint 03 — Desenvolvimento Principal
