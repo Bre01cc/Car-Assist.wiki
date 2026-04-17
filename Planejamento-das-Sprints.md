@@ -4,13 +4,13 @@
 
 # Sprint 01 — Estruturação Inicial do Projeto
 
-## Objetivo
-
-Organizar a base do projeto, definindo a identidade visual inicial, estruturando o cronograma de desenvolvimento e iniciando a modelagem do banco de dados.
-
 ## Período
 
-**07/04/2026 a 17/04/2026**
+### **07/04/2026 a 17/04/2026**
+
+## Objetivo
+
+Organizar a base do projeto, estruturando o cronograma de desenvolvimento e iniciando a modelagem do banco de dados e Front-End.
 
 ## Entregas
 
@@ -23,7 +23,7 @@ Apresentação inicial do projeto demonstrando o fluxo principal de telas, propo
 
 ### 2. Revisão de Design
 
-Refinamento visual da interface mobile após feedback interno da equipe.
+Refinamento visual da interface mobile após feedback interno da equipe, ficou combinado que app teria uma identidade visual diferente da Web.
 
 Ajustes previstos:
 
@@ -46,7 +46,7 @@ Construção do modelo conceitual contendo:
 
 ### 4. Planejamento das Sprints
 
-Definição das etapas de desenvolvimento, metas, responsáveis e cronograma geral do projeto.
+Definição das etapas de desenvolvimento geral do projeto.
 
 - **Data de entrega:** 17/04/2026  
 - **Responsáveis:** Breno e Guilherme
@@ -66,13 +66,13 @@ Desenvolvimento visual estático das telas web de:
 
 # Sprint 02 — Finalização da Modelagem e Início do Desenvolvimento
 
-## Objetivo
-
-Concluir a estrutura técnica inicial do sistema, finalizar a modelagem do banco de dados e avançar no desenvolvimento das primeiras telas e da documentação da API.
-
 ## Período
 
-**17/04/2026 a 30/04/2026**
+### **17/04/2026 a 30/04/2026**
+
+## Objetivo
+
+Concluir a estrutura técnica inicial do sistema, finalizar a modelagem do banco de dados e avançar no desenvolvimento das telas e da documentação da API.
 
 ## Entregas
 
@@ -103,8 +103,7 @@ Documentação inicial dos endpoints da API contendo:
 - Rotas;
 - Métodos HTTP;
 - Estrutura de requisição;
-- Estrutura de resposta;
-- Testes iniciais.
+- Estrutura de resposta.
 
 - **Data de entrega:**
 - **Responsável:** Breno
@@ -115,10 +114,11 @@ Construção das telas mobile de:
 
 - Login;
 - Cadastro;
+- Home;
 - Navegação inicial.
 
 - **Data de entrega:** 22/04/2026
-- **Responsável:** 
+- **Responsável:** Gustavo
 
 ### 5. Telas Principais do Sistema
 
@@ -135,14 +135,13 @@ Desenvolvimento das principais interfaces da aplicação:
 ---
 
 # Sprint 03 — Desenvolvimento Principal
+## Período
+
+### **30/04/2026 a 15/05/2026**
 
 ## Objetivo
 
 Dar continuidade ao desenvolvimento do sistema, implementando as principais funcionalidades e conectando front-end, mobile e banco de dados.
-
-## Período
-
-**30/04/2026 a 15/05/2026**
 
 ## Entregas
 
@@ -154,12 +153,12 @@ Dar continuidade ao desenvolvimento do sistema, implementando as principais func
 - Integração com banco de dados.
 
 - **Data de entrega:**
-- **Responsável:** 
+- **Responsável:** Breno 
 
 ### Front-end Web
 
-- Consumo da API;
-- Implementação das telas restantes;
+- Consumo da API maps;
+- Implementação das telas;
 - Validações de formulários;
 - Navegação entre módulos.
 
@@ -184,13 +183,14 @@ Dar continuidade ao desenvolvimento do sistema, implementando as principais func
 
 # Sprint 04 — Integração e Testes
 
+## Período
+
+**15/05/2026 a 29/05/2026**
+
 ## Objetivo
 
 Concluir as funcionalidades pendentes, integrar todas as partes do sistema e realizar testes para garantir estabilidade antes da entrega final.
 
-## Período
-
-**15/05/2026 a 29/05/2026**
 
 ## Entregas
 
@@ -208,8 +208,8 @@ Concluir as funcionalidades pendentes, integrar todas as partes do sistema e rea
 - Correções de usabilidade;
 - Integração total com API.
 
-- **Data de entrega:**
-- **Responsável:** 
+- **Data de entrega:** A definir
+- **Responsável:** A definir
 
 ### Mobile
 
@@ -217,8 +217,8 @@ Concluir as funcionalidades pendentes, integrar todas as partes do sistema e rea
 - Correções de interface;
 - Integração definitiva com back-end.
 
-- **Data de entrega:**
-- **Responsável:** 
+- **Data de entrega:** A definir
+- **Responsável:** A definir
 
 ### Banco de Dados
 
@@ -226,8 +226,8 @@ Concluir as funcionalidades pendentes, integrar todas as partes do sistema e rea
 - Testes de integridade;
 - Revisão de consultas.
 
-- **Data de entrega:**
-- **Responsável:** 
+- **Data de entrega:** A definir
+- **Responsável:** A definir
 
 
 ### Apresentação
@@ -237,14 +237,13 @@ Concluir as funcionalidades pendentes, integrar todas as partes do sistema e rea
 ---
 
 # Sprint 05 — Apresentação Final
+## Período
+
+### **29/05/2026 a 09/06/2026**
 
 ## Objetivo
 
 Preparar a versão final do projeto, organizar a apresentação e alinhar a participação de cada integrante no dia da banca.
-
-## Período
-
-**29/05/2026 a 09/06/2026**
 
 ## Entregas
 
@@ -254,8 +253,8 @@ Preparar a versão final do projeto, organizar a apresentação e alinhar a part
 - Validação final de funcionamento;
 - Correções emergenciais, se necessário.
 
-- **Data de entrega:**
-- **Responsável:** 
+- **Data de entrega:** A definir
+- **Responsável:** A definir
 
 ### Apresentação
 
@@ -265,7 +264,7 @@ Preparar a versão final do projeto, organizar a apresentação e alinhar a part
 - Revisão técnica do conteúdo.
 
 - **Data de entrega:**
-- **Responsável:** 
+- **Responsável:** Breno, Guilherme, Nikolas e Gustavo Mathias 
 
 ---
 
