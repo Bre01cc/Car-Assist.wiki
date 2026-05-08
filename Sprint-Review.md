@@ -1,5 +1,7 @@
 ## Sprint 01
 
-## Sprint 02
-A relação do grupo se dessenvolveu bem durante essas sprint com ausencias justificadas e com compromisso no desenvolvimento do projeto, apesar das melhoras
-duas tarefas importantes para o desenvolvimento do projeto forma postergadas para 3 sprint sendo elas [swagger]() e [desenvolvimento inicial do mobile]() e isso se teve pela  quantidade de tarefas alocadas para cada integrante. Com isso em vista, percebemos que tarefas que são importantes para continuaidade do desenvolvimento precisão ter mais integrantes no seu processo e uma comunicação mais claras sobre os problemas que houverem durante uma tarefa.
+Sprint 02
+
+A relação do grupo se desenvolveu bem durante esta sprint, com ausências justificadas e comprometimento no desenvolvimento do projeto. Apesar das melhorias alcançadas, duas tarefas importantes para a continuidade do projeto foram postergadas para a Sprint 03: [Swagger]() e [desenvolvimento inicial do mobile]().
+
+Esse adiamento ocorreu devido à grande quantidade de tarefas alocadas para cada integrante da equipe. Com isso em vista, percebemos que atividades essenciais para a continuidade do desenvolvimento precisam contar com mais integrantes envolvidos em seu processo, além de uma comunicação mais clara sobre os problemas encontrados durante a execução de cada tarefa.
