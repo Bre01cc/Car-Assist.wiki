@@ -1,6 +1,4 @@
-# Visão Geral
-
-## Sobre
+# Visão geral
 
 O planejamento das sprints foi estruturado de forma progressiva, permitindo que o desenvolvimento do projeto ocorresse de maneira organizada e incremental. Cada etapa foi definida com objetivos específicos, começando pela modelagem e definição da estrutura do sistema, passando pelo desenvolvimento das funcionalidades principais, integração entre os módulos e finalizando com testes, ajustes e preparação para entrega.
 
